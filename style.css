@@ -1,0 +1,151 @@
+* {
+    background-color: bisque;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+#par {
+    line-height: normal;
+}
+
+hr {
+    color: green;
+}
+
+#zero {
+    width: 5px;
+    height: 5px;
+    margin: 50px;
+    padding: 50px;
+    /* border-radius: 2%; */
+}
+
+img [scr="Images"] {
+    width: 50px;
+    height: 50px;
+    border-radius: 2%;
+    /* border: 5; */
+
+}
+
+section h2 {
+    margin: 5px;
+    padding: 5px;
+
+}
+
+div ul li {
+    color: blueviolet;
+}
+
+.city {
+    font-weight: bold;
+}
+
+table {
+    border: 1;
+    padding: 8;
+    border-collapse: collapse;
+}
+
+tr {
+    background-color: #f2f2f2;
+}
+
+blockquote {
+    padding: 15px;
+    border-left: 5px solid #4CAF50;
+    background-color: #f9f9f9;
+    font-style: italic;
+}
+
+#subscribe {
+    padding: 15px;
+    margin: 20px 0;
+    max-width: 300px;
+}
+
+input {
+    width: 70%;
+    padding: 8px;
+    margin-right: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 10%;
+}
+
+#tips {
+    border: 2px solid #4CAF50;
+    padding: 20px;
+    margin: 20px 0;
+
+}
+
+
+
+section {
+    border: 1px solid #ccc;
+
+    margin: 20px;
+
+    padding: 20px;
+
+    background: #fff;
+
+    border-radius: 8px;
+
+}
+
+.tip {
+    margin-top: 0;
+    color: #333;
+}
+
+#top ol {
+    list-style-type: decimal;
+    margin: 20px;
+    padding-left: 40px;
+}
+
+#top ol li {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #444;
+}
+
+em,
+i {
+    font-style: italic;
+    color: #a33;
+}
+
+#but {
+    padding: 8px 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+/* body {
+  background-image: url('full-shot-travel-concept-with-landmarks_23-2149153258.avif');
+ background-repeat:repeat-y;
+} */
+#navi{
+    justify-content: center;
+}
